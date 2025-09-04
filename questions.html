@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questions</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="Logo_last.png">
+  <script src="./questions.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.7.0/dist/confetti.browser.min.js"></script>
+
+</head>
+<style>
+  .container{
+    width: 87%;
+  }
+  #question {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  color: black;
+  font-size: 1rem;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: 500;
+  font-size: larger;
+}
+</style>
+<body>
+  <!-- <audio id="cheers">
+    <source src="cheers.mp3" type="audio/mpeg">
+  </audio> -->
+  <!-- <audio id="points" src="Points.mp3"></audio>
+  <audio id="fail" src="fail.mp3"></audio> -->
+  <audio id="submit-sound" src="./assests/sounds/submit.mp3"></audio>
+  <header class="header">
+    <img src="./assests/logo/Logo.png" alt="Logo" class="logo">
+    <span><img src="./assests/logo/header.png" alt="Header" class="header-image"></span>
+  </header>
+  <main class="container">
+    <h1 id="heading" class="text-center"></h1>
+    <div id="buttonContainer" class="text-center"></div>
+    <div style="text-align: center; margin: 10px;">
+    <!-- <button class="modal-btn btn " data-toggle="modal" data-target="#storyModal">Click here to read paragraph</button> -->
+  </div>
+    <div class="row maindiv">
+      <!-- <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 numdiv">
+        <p id="numdiv"></p>
+      </div> -->
+      <div class="col-lg-5 col-md-5 col-sm-5 col-xs-5 imgdiv" id="picdiv">
+        <!-- <img id="math_ques" src="Math Question.jpg" class="img-responsive"> -->
+        <div id="question"></div>
+      </div>
+      <div id="questiondiv" class="col-lg-7 col-md-7 col-sm-7 col-xs-7">
+        
+        <br>
+        <div class="menu" id="head">
+          <ul id="options"></ul>
+        </div>
+        <button id="subbtn" class="btn btn-success" onclick="checkAnswer()">Submit Answer</button>
+        <button id="nextbtn" class="btn btn-primary" onclick="newques()" style="display:none">Next</button>
+        <p id="result"></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="storyModal" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">Blaise Pascal: A Brilliant Mind in Science and Mathematics
+          </h3>
+        </div>
+        <div class="modal-body">
+          <p>Blaise Pascal (1623–1662) was a French mathematician, physicist, inventor, and philosopher whose contributions have greatly shaped modern science and mathematics. Born in Clermont-Ferrand, France, Pascal showed exceptional intelligence from a young age. By the time he was just 16, he had already written a significant work on projective geometry, which demonstrated his understanding of complex mathematical ideas. His innovative thinking extended beyond mathematics as he also explored natural sciences and made groundbreaking discoveries in fluid mechanics and pressure.</p>
+
+<p>One of Pascal's most notable inventions was the Pascaline, an early mechanical calculator. This device, capable of performing basic arithmetic operations like addition and subtraction, was designed to assist his father, who was a tax collector. In the field of physics, Pascal’s experiments on liquids and gases led to the discovery of Pascal's Law, which states that pressure exerted on a confined fluid is transmitted evenly in all directions. This principle remains essential in engineering and is used in hydraulic systems like car brakes and elevators.</p>
+
+<p>Later in life, Pascal shifted his focus to philosophy and theology, where he explored deeper questions about existence, faith, and human nature. His famous work, Pensées, is a collection of thoughts that reflect his beliefs and understanding of life’s complexities. Despite his short life of just 39 years, Blaise Pascal’s contributions continue to influence various fields, from mathematics and science to philosophy. He is remembered not only for his brilliance but also for his ability to connect the abstract world of ideas with practical applications.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>

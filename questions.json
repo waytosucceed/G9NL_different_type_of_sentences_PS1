@@ -1,0 +1,122 @@
+{
+  "heading": "Different Types of Sentences",
+  "topics": [
+    {
+      "heading": "Different Types of Sentences",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Pick the option that explains why the following is an exclamatory sentence:<br><b> “Watch out for that branch!”</b>",
+    "options": [
+      "It asks a question using a helping verb",
+      "It offers information in a calm tone",
+      "It expresses urgency or alarm and ends with an exclamation mark",
+      "It gives a casual suggestion without force"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following is the best example of an imperative sentence?",
+    "options": [
+      "“That was a very bold move.”",
+      "“Close the window before the wind blows it shut.”",
+      "“Is this the only way out of the valley?”",
+      "“How strange the air feels tonight!”"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Pick the exclamatory sentence from the options below:",
+    "options": [
+      "“What a terrifying sound that was!”",
+      "“They will arrive by nightfall.”",
+      "“Let them take the lead this time.”",
+      "“Can you hear the wolves howling?”"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of the following is an <b>interrogative sentence</b>?",
+    "options": [
+      "“Shout again so they can hear us!”",
+      "“Are they close enough to see us?”",
+      "“We will wait until morning.”",
+      "“Oh no, not again!”"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Pick the declarative sentence from the options below:",
+    "options": [
+      "“Get out of the way!”",
+      "“Is that a fire on the hill?”",
+      "“The valley fills with fog after dusk.”",
+      "“What a terrible mistake that was!”"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Which of the following is a <b>declarative sentence</b>?",
+    "options": [
+      "“Hurry up or we’ll miss them!”",
+      "“What did you hear out there?”",
+      "“Help!”",
+      "“They set up camp before nightfall.”"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "Pick the imperative sentence from the options below:",
+    "options": [
+      "“Why are you standing there?”",
+      "“They continued walking without speaking.”",
+      "“Do not go into the woods alone.”",
+      "“What a narrow escape that was!”"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the following is an exclamatory sentence?",
+    "options": [
+      "“How silent the forest is tonight!”",
+      "“Can you hear the branches breaking?”",
+      "“We must move now.”",
+      "“The men are waiting at the ridge.”"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the <b>primary function of an interrogative sentence</b>?",
+    "options": [
+      "To express an intense emotional response",
+      "To state a fact or opinion",
+      "To command or give an instruction",
+      "To ask a question or request information"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "Pick the option that explains why the following is an imperative sentence:<br><b> “Speak only when spoken to.”</b>",
+    "options": [
+      "It starts with “when” and ends with a question mark",
+      "It expresses fear with an exclamation mark",
+      "It gives a direct instruction using a base verb",
+      "It states a general fact in a neutral tone"
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
